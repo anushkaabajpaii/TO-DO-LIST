@@ -1,0 +1,134 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #011e27,
+        #104760,
+        #145a6d
+    );
+}
+
+.container{
+    width:90%;
+    max-width:650px;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(170, 30, 123, 0.15);
+    backdrop-filter:blur(12px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.2);
+    color:white;
+}
+
+.header{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.header h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+.header p{
+    opacity:0.9;
+}
+
+.home-btn{
+    float:right;
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:rgb(237, 241, 242);
+    color:#052865;
+    font-weight:bold;
+}
+
+.input-section{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.input-section input{
+    flex:1;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+}
+
+.input-section button{
+    padding:15px 25px;
+    border:none;
+    border-radius:12px;
+    background:#e46780;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.input-section button:hover{
+    transform:scale(1.05);
+}
+
+#taskList{
+    list-style:none;
+}
+
+#taskList li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+    margin-top:12px;
+    background: whitesmoke;
+    color: black;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+#taskList li:hover{
+    transform:translateY(-3px);
+}
+
+.task-buttons{
+    display:flex;
+    gap:8px;
+}
+
+.complete-btn{
+    background:black;
+    border:none;
+    padding:8px 12px;
+    border-radius:8px;
+    color:rgb(175, 103, 103);
+    cursor:pointer;
+}
+
+.delete-btn{
+    background:black;
+    border:palevioletred;
+    padding:8px 12px;
+    border-radius:8px;
+    color:rgb(175, 103, 103);
+    cursor:pointer;
+}
+
+
+
+.completed{
+    text-decoration:line-through;
+    opacity:0.6;
+}
